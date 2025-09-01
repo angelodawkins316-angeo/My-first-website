@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ayotundez wedding</title>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5613005313259154" crossorigin="anonymous"></script>
+<style>
+  .body1 {  
+  margin: 0;  
+  padding: 0;  
+  font-family: 'Segoe Script', cursive, sans-serif;  
+  background: url("wed1.jpg") no-repeat center center/cover;  
+  display: flex;  
+  justify-content: center;  
+  align-items: center;  
+  min-height: 100vh;  
+  text-align: center;  
+  flex-direction: column;  
+}  
+
+/* Typing Effect */  
+#name {  
+  white-space: pre-line;  
+  overflow: hidden;  
+  border-right: 3px solid #d4af37;  
+  border-radius: 20px;  
+  width: 0;  
+  background-color: rgba(255,255,255,0.8);  
+  padding: 15px;  
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);  
+  animation: typing 4s steps(40, end) forwards, blink 0.7s infinite;  
+  font-size: clamp(16px, 4vw, 35px);  
+  color: #5a3e2b;  
+  margin-bottom: 20px;  
+}  
+
+@keyframes typing { from { width: 0 } to { width: 80% } }  
+@keyframes blink { 50% { border-color: transparent } }  
+
+.ayot { font-size: clamp(20px, 6vw, 50px); color: #9b4d61; font-weight: bold; }  
+.weds { font-size: clamp(18px, 5vw, 35px); color: #d4af37; }  
+.p2 { font-size: clamp(14px, 3vw, 24px); margin-top: 10px; color: #555; }  
+.p1 { font-size: clamp(14px, 3.5vw, 26px); font-style: italic; margin-top: 5px; color: #333; }
+
+/* Container Sections */
+.sec1, .sec2, .sec3 {  
+  padding: 20px;  
+  width: 600px;  
+  max-width: 90%;  
+  margin: 20px auto;  
+  border-radius: 20px;  
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);  
+}  
+
+.sec1 { background-image: url(tayo016.jpg); background-size: cover; }  
+.sec2 { background: linear-gradient(135deg, #f5f5dc, #faf0e6); }  
+.sec3 { background: linear-gradient(135deg, #ffe4e1, #fff5f7); }  
+
+/* Countdown box */  
+#div4 {  
+  margin-top: 20px;  
+  padding: 10px 20px;  
+  border-radius: 15px;  
+  border: 2px solid #d4af37;  
+  background: #fffaf0;  
+  font-size: clamp(16px, 5vw, 28px);  
+  font-weight: bold;  
+  color: #5a3e2b;  
+  box-shadow: 0 0 15px rgba(212,175,55,0.4);  
+  display: inline-block;  
+}  
+
+li {  
+  background-color: #fff;  
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);  
+  font-size: clamp(14px, 3vw, 20px);  
+  padding: 10px;  
+  border-radius: 8px;  
+  margin-bottom: 12px;  
+  list-style: none;  
+}
+
+li:hover{
+  background-color: transparent;
+  padding: 12px;
+}
+
+.church {  
+  background-color: white;  
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);  
+  font-size: clamp(14px, 3vw, 20px);  
+  border-radius: 15px;  
+  margin-bottom: 20px;  
+  padding: 15px;  
+}
+.church:hover{
+  padding: 25px;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3),
+  0 -6px 10px rgba(0,0,0,0.3);  
+}
+
+h1, h2 { margin: 5px 0; color: #5a3e2b; }  
+
+/* BODY2 (Gallery) */
+.body2 { margin: 0; padding: 20px; font-family: Arial, sans-serif; background: #f4f4f4; }
+.body2 h1 { text-align: center; margin-bottom: 20px; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+.gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: transform 0.3s ease; cursor: pointer; }
+.gallery img:hover { transform: scale(1.05); }
+
+/* BODY3 (Quotes) */
+.body3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh; /* reduced height */
+  padding: 40px 20px;
+  font-family: "Georgia", serif;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Heading above quotes */
+.somequote {
+  position: relative;
+  z-index: 3;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.somequote p {
+  font-size: clamp(18px, 5vw, 32px);
+  font-weight: bold;
+  color: #5a3e2b;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 10px 20px;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+/* Floating hearts */
+.heart {
+  position: absolute;
+  color: rgba(255, 105, 180, 0.7);
+  font-size: 1.5rem;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.8;
+  z-index: 0;
+}
+@keyframes floatUp {
+  0% { transform: translateY(100vh) scale(0.5); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-10vh) scale(1.2); opacity: 0; }
+}
+
+/* Slider */
+.slider-container {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px 25px;
+  border-radius: 20px;
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  position: relative;
+  overflow: hidden;
+  z-index: 2;
+}
+.quote {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  color: #333;
+  opacity: 0;
+  transition: all 0.8s ease;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%) scale(0.95);
+  width: 85%;
+}
+.quote.active { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.buttons {
+  margin-top: 280px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(to right, #ff758c, #ff7eb3);
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+button:hover { transform: scale(1.05); }
+
+/* Responsive */
+@media (max-width: 768px) {
+  #name { font-size: clamp(14px, 5vw, 28px); }
+  .sec1, .sec2, .sec3 { width: 90%; }
+  .quote { font-size: 1.1rem; }
+  .somequote p { font-size: 1.5rem; }
+  .buttons { margin-top: 220px; }
+}
+@media (max-width: 480px) {
+  body { padding: 10px; }
+  li, .church { font-size: 14px; }
+  .quote { font-size: 1rem; }
+  .buttons { margin-top: 180px; }
+}
+.body4 {
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .accordion {
+      width: 100%;
+      max-width: 600px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      background: #fff;
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid #ddd;
+    }
+
+    .accordion-header {
+      background: #fff;
+      padding: 15px 20px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: background 0.3s;
+    }
+
+    .accordion-header:hover {
+      background: #f0f0f0;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      background: #fafafa;
+      padding: 0 20px;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+      font-size: 0.95rem;
+    }
+
+    .accordion-content p {
+      margin: 15px 0;
+    }
+
+    .accordion-item.active .accordion-content {
+      max-height: 200px; /* enough for content */
+      padding: 15px 20px;
+    }
+
+    /* 📱 Mobile responsiveness */
+    @media (max-width: 600px) {
+      .accordion {
+        max-width: 100%;
+      }
+      .accordion-header {
+        font-size: 0.9rem;
+        padding: 12px 16px;
+      }
+      .accordion-content {
+        font-size: 0.85rem;
+      }
+    }
+
+    /* 💻 Larger screens */
+    @media (min-width: 1024px) {
+      .accordion-header {
+        font-size: 1.2rem;
+      }
+      .accordion-content {
+        font-size: 1rem;
+      }
+    }
+    
+    .body5 {
+    margin: 0;
+    font-family: 'Segoe Script', cursive, sans-serif;
+    background: linear-gradient(135deg, #ffe6f0, #fff);
+    color: #333;
+    overflow-x: hidden;
+  }
+
+  .carousel-wrap {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding: 40px 0;
+  }
+
+  .carousel-track {
+    display: flex;
+    gap: 18px;
+    transition: transform 0.6s ease;
+    will-change: transform;
+  }
+
+  .card {
+    min-width: 280px;
+    max-width: 320px;
+    padding: 20px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #fdfbfb, #ebedee);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .card.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .card h2 {
+    font-size: 20px;
+    margin: 0 0 10px;
+    color: #d63384;
+  }
+
+  .card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #555;
+  }
+
+  .dots {
+    text-align: center;
+    margin-top: 20px;
+  }
+
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #bbb;
+    border: none;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .dot.active {
+    background: #d63384;
+  }
+
+  /* Modal */
+  .modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    animation: fadeOut 0.4s forwards;
+  }
+
+  .modal.open {
+    display: flex;
+    animation: fadeIn 0.4s forwards;
+  }
+
+  .modal-content {
+    background: #fff;
+    padding: 25px;
+    border-radius: 20px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    animation: slideUp 0.5s ease;
+  }
+
+  .modal-content h2 {
+    margin: 0;
+    color: #d63384;
+  }
+
+  .modal-content h4 {
+    margin: 5px 0 15px;
+    font-weight: normal;
+    color: #666;
+  }
+
+  .modal-content p {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.6;
+  }
+
+  .close {
+    margin-top: 15px;
+    background: #d63384;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  /* Animations */
+  @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+  @keyframes fadeOut { from {opacity: 1;} to {opacity: 0;} }
+  @keyframes slideUp { from {transform: translateY(20px);} to {transform: translateY(0);} }
+</style>
+</head>
+<body>
+   <audio id="mySong" <source src="sand2.mp3" type=""></audio>
+<div class="body1">
+  
+  <section class="sec1">  
+    <div id="name">  
+      <p>  
+        <span class="ayot">AYOTUNDE</span><br>  
+        <span class="weds">💍 WEDS 💍</span><br>  
+        <span class="ayot">AYOPEMISIRE</span>  
+      </p>  
+      <p class="p2">Two Souls, One Journey</p>  
+      <p class="p1"><q>Together is a beautiful place to be</q></p>  
+    </div>  
+    <div id="div4">  
+      <span id="hour"></span> :  
+      <span id="minute"></span> :  
+      <span id="seconds"></span>  
+    </div> 
+  </section>  
+
+  <section class="sec2">  
+    <h1>Wedding Information</h1>  
+    <div class="church"><h2>Church Address:</h2><p>Venue: input value here</p></div>  
+    <div class="church"><h2>RSVP:</h2><p>input rsvp here</p></div>  
+    <div class="church"><h2>Color of the Day:</h2><p>input color of the day here</p></div>  
+  </section>  
+
+  <section class="sec3">  
+    <h2>Order Of Event</h2>  
+    <ul>  
+      <li>Opening Prayer</li>  
+      <li>Worship And Praise</li>  
+      <li>Processional Hymns</li>  
+      <li>Bible Reading</li>  
+      <li>Announcement</li>  
+      <li>Solemnization</li>  
+      <li>Choir Ministration</li>  
+      <li>Message</li>  
+      <li>Signing Of Marriage Certificate</li>  
+      <li>Photograph With The Bridegroom</li>  
+      <li>Menu!!!</li>  
+      <li>Benediction</li>  
+    </ul>  
+  </section> 
+</div>
+
+<!-- BODY2 (Gallery) -->
+<div class="body2">
+  <h1>PICTURE OF THE BRIDEGROOM</h1>
+  <div class="gallery">
+    <img alt="" src="tayo1.jpeg">
+    <img alt="" src="tayo04.jpg">
+    <img alt="" src="tayo03.jpg">
+    <img alt="" src="tayo02.jpg">
+    <img alt="" src="tayo01.jpg">
+    <img alt="" src="tayo9.jpg">
+    <img alt="" src="tayo8.jpg">
+    <img alt="" src="tayo7.jpg">
+    <img alt="" src="tayo6.jpg">
+    <img alt="" src="tayo5.jpg">
+    <img alt="" src="tayo5.jpg">
+    <img alt="" src="tayo4.jpg">
+    <img alt="" src="tayo3.jpg">
+    <img alt="" src="tayo2.jpg">
+    <img alt="" src="tayo012.jpg">
+    <img src="tayo1.jpeg" alt="">
+  </div>
+</div>
+
+<div class="body3">
+  <div class="somequote"><p>QUOTES FROM LOVED ONES</p></div>
+  <div id="hearts-container"></div>
+  <div class="slider-container">
+    <div class="quote active">💍 "A successful marriage requires falling in love many times, always with the same person."</div>
+    <div class="quote">🌸 "Love is not about how many days, months, or years you’ve been together. Love is about how much you love each other every single day."</div>
+    <div class="quote">💒 "Two souls with but a single thought, two hearts that beat as one."</div>
+    <div class="quote">💖 "Marriage is the golden ring in a chain whose beginning is a glance and whose ending is eternity."</div>
+    <div class="quote">🌹 "Every love story is beautiful, but ours is my favorite."</div>
+    <div class="buttons">
+      <button onclick="prevQuote()">⟵ Prev</button>
+      <button onclick="nextQuote()">Next ⟶</button>
+    </div>
+  </div>
+</div>
+
+ <div class="body5">
+<div class="carousel-wrap">
+  <div class="carousel-track" id="track">
+    <div class="card" data-index="0">
+      <h2>How It Started</h2>
+      <p>The rainy bus stop meeting...</p>
+    </div>
+    <div class="card" data-index="1">
+      <h2>The First Date</h2>
+      <p>A cozy café and long walk...</p>
+    </div>
+    <div class="card" data-index="2">
+      <h2>Growing Together</h2>
+      <p>Little adventures became memories...</p>
+    </div>
+    <div class="card" data-index="3">
+      <h2>The Proposal</h2>
+      <p>A quiet night under the stars...</p>
+    </div>
+    <div class="card" data-index="4">
+      <h2>Today</h2>
+      <p>The wedding day begins...</p>
+    </div>
+  </div>
+</div>
+
+<div class="dots" id="dots"></div>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+    <h4 id="modalSubtitle"></h4>
+    <p id="modalBody"></p>
+    <button class="close" id="closeModal">Close</button>
+  </div>
+</div>
+</div>
+
+  <div class="accordion">
+    <div class="accordion-item">
+      <div class="accordion-header">What should I wear?</div>
+      <div class="accordion-content">
+        <p>You can wear formal or traditional dress, whichever you prefer.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">What should I bring?</div>
+      <div class="accordion-content">
+        <p>Please bring your invitation card and a cheerful smile!</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Is there a gift registry?</div>
+      <div class="accordion-content">
+        <p>Yes, the gift registry details will be shared with all invited guests.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Will there be food?</div>
+      <div class="accordion-content">
+        <p>Yes, a variety of meals and drinks will be served at the event.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Can I bring a guest?</div>
+      <div class="accordion-content">
+        <p>Please confirm with the host before bringing an additional guest.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">Where is the venue?</div>
+      <div class="accordion-content">
+        <p>The event will take place at the City Hall Banquet Center.</p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <div class="accordion-header">What time does it start?</div>
+      <div class="accordion-content">
+        <p>The event starts at 4:00 PM sharp.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div id="audiblePopup" style="display:none; position:fixed; top:50%; left:50%;
+transform:translate(-50%, -50%); background:white; padding:20px; 
+border:3px solid #000; z-index:9999; box-shadow:0 0 15px rgba(0,0,0,0.5); max-width:300px; text-align:center;">
+
+  <h2>🎧 Try Audible Free!</h2>
+  <p>Get 1 audiobook free + unlimited podcasts for 30 days.</p>
+  <a href="YOUR_AFFILIATE_LINK_HERE" target="_blank" 
+     style="display:inline-block; padding:10px 20px; background: transparent; color: black; text-decoration:none; border-radius:5px;">
+     Start Free Trial
+  </a>
+  <br><br>
+  <button onclick="document.getElementById('audiblePopup').style.display='none'" 
+          style="padding:5px 10px; cursor:pointer;">Close</button>
+</div>
+<script>
+  // Set the wedding date/time here (YYYY, MM-1, DD, HH, MM, SS)
+  // Months are 0-based (0=Jan, 11=Dec)
+  const weddingDate = new Date(2025, 11, 28, 9, 0, 0); // Dec 25, 2025 12:00:00
+
+  function updateCountdown() {
+    const now = new Date();
+    let diff = weddingDate - now; // difference in milliseconds
+
+    if (diff <= 0) {
+      document.getElementById('hour').innerHTML = "00";
+      document.getElementById('minute').innerHTML = "00";
+      document.getElementById('seconds').innerHTML = "00";
+      clearInterval(interval);
+      return;
+    }
+
+    const h = Math.floor(diff / (1000 * 60 * 60));
+    const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+    document.getElementById('hour').innerHTML = h < 10 ? '0' + h : h;
+    document.getElementById('minute').innerHTML = m < 10 ? '0' + m : m;
+    document.getElementById('seconds').innerHTML = s < 10 ? '0' + s : s;
+  }
+
+  const interval = setInterval(updateCountdown, 1000);
+  updateCountdown(); // run immediately
+
+// Quote Slider
+const quotes=document.querySelectorAll('.quote'); let current=0; let autoSlide;
+function showQuote(index){ quotes.forEach((q,i)=>{ q.classList.remove('active'); if(i===index) q.classList.add('active'); }); }
+function nextQuote(){ current=(current+1)%quotes.length; showQuote(current); resetAutoSlide(); }
+function prevQuote(){ current=(current-1+quotes.length)%quotes.length; showQuote(current); resetAutoSlide(); }
+function startAutoSlide(){ autoSlide=setInterval(nextQuote,5000); }
+function resetAutoSlide(){ clearInterval(autoSlide); startAutoSlide(); }
+startAutoSlide();
+
+// Floating Hearts
+const heartsContainer=document.getElementById("hearts-container");
+function createHeart(){ 
+  const heart=document.createElement("div");
+  heart.classList.add("heart"); heart.innerHTML="❤"; 
+  heart.style.left=Math.random()*100+"vw"; 
+  heart.style.fontSize=(Math.random()*20+15)+"px"; 
+  heart.style.animationDuration=(Math.random()*5+5)+"s"; 
+  heartsContainer.appendChild(heart); 
+  setTimeout(()=>{heart.remove();},10000); 
+}
+setInterval(createHeart,800);
+
+const items = document.querySelectorAll(".accordion-item");
+
+    items.forEach(item => {
+      item.querySelector(".accordion-header").addEventListener("click", () => {
+        items.forEach(i => {
+          if (i !== item) i.classList.remove("active"); // close others
+        });
+        item.classList.toggle("active"); // toggle current
+      });
+    });
+    
+     const audio = document.getElementById("mySong");
+let lastTap = 0;
+
+// For touc
+function startAudio() {
+  if (!played) {
+    audio.play();
+    played = true;
+  }
+}
+document.body.addEventListener("click", () => {
+  audio.play();
+});
+
+
+const track = document.getElementById('track');
+const cards = Array.from(track.children);
+const dotsWrap = document.getElementById('dots');
+const modal = document.getElementById('modal');
+const modalTitle = document.getElementById('modalTitle');
+const modalSubtitle = document.getElementById('modalSubtitle');
+const modalBody = document.getElementById('modalBody');
+const closeModal = document.getElementById('closeModal');
+
+const stories = [
+  { title: 'How It Started', subtitle: 'The first meeting', body: 'They met by chance at a rainy bus stop. A crowded platform, a missed bus, and a too-small umbrella. A small misunderstanding turned into a shared shelter, a conversation about music, and two shy smiles that lingered longer than the rain.' },
+  { title: 'The First Date', subtitle: 'A coffee and a long walk', body: 'On the first date they chose a cozy corner table at a little cafe. Talk spilled easily; they lost track of time and ended the evening with a walk through the market where string lights made the stalls feel like stars.' },
+  { title: 'Growing Together', subtitle: 'Small adventures', body: 'From cooking lessons to movie marathons, and from silly arguments about playlists to deep talks at 2 a.m., they built a life of inside jokes and mutual support. Small adventures turned into a shared home of memories.' },
+  { title: 'The Proposal', subtitle: 'A quiet, perfect moment', body: 'On a clear night beneath a canopy of stars, one knee bent on a familiar stone path. A single question, a tear, and a joyful yes — the world seemed to pause and bless the moment.' },
+  { title: 'Today', subtitle: 'The wedding day', body: 'Surrounded by family and friends, with vows exchanged and laughter all around, they promised to keep the adventure alive. From this day forward, they step into a new chapter together.' }
+];
+
+// Create dots
+cards.forEach((c,i)=>{
+  const d=document.createElement('button');
+  d.className='dot'+(i===0?' active':'');
+  d.addEventListener('click',()=>goTo(i));
+  dotsWrap.appendChild(d);
+});
+
+let index=0, startX=0, currentX=0, isDown=false;
+const gap=18;
+
+function update(){
+  const card=cards[index];
+  const containerWidth=document.querySelector('.carousel-wrap').clientWidth;
+  const center=(containerWidth-card.offsetWidth)/2;
+  let offset=0;
+  for(let i=0;i<index;i++) offset+=cards[i].offsetWidth+gap;
+  const tx=-offset+center;
+  track.style.transform=`translateX(${tx}px)`;
+
+  cards.forEach((c,i)=> c.classList.toggle('show', i===index));
+  Array.from(dotsWrap.children).forEach((d,di)=>d.classList.toggle('active', di===index));
+}
+
+function clamp(v,min,max){return Math.max(min,Math.min(max,v));}
+function goTo(i){ index=clamp(i,0,cards.length-1); update(); }
+
+track.addEventListener('pointerdown',(e)=>{
+  isDown=true; startX=e.clientX; currentX=startX;
+  track.style.transition='none';
+});
+track.addEventListener('pointermove',(e)=>{
+  if(!isDown) return;
+  currentX=e.clientX;
+  const dx=currentX-startX;
+  track.style.transform=`translateX(calc(${getCurrentTranslate()}px + ${dx}px))`;
+});
+track.addEventListener('pointerup',(e)=>{
+  if(!isDown) return;
+  isDown=false;
+  const dx=e.clientX-startX;
+  track.style.transition='';
+  if(Math.abs(dx)>60){ if(dx<0) goTo(index+1); else goTo(index-1); }
+  else update();
+});
+
+function getCurrentTranslate(){
+  const style=window.getComputedStyle(track);
+  const matrix=new WebKitCSSMatrix(style.transform||style.webkitTransform);
+  return matrix.m41||0;
+}
+
+cards.forEach(c=>{
+  c.addEventListener('click',()=>openStory(Number(c.dataset.index)));
+});
+
+function openStory(i){
+  const s=stories[i];
+  modalTitle.textContent=s.title;
+  modalSubtitle.textContent=s.subtitle;
+  modalBody.textContent=s.body;
+  modal.classList.add('open');
+}
+function close(){ modal.classList.remove('open'); }
+closeModal.addEventListener('click',close);
+modal.addEventListener('click',(e)=>{ if(e.target===modal) close(); });
+
+window.addEventListener('load',()=>{ setTimeout(update,80); });
+window.addEventListener('resize',update);
+
+window.onload = function() {
+    setTimeout(function(){
+        document.getElementById('audiblePopup').style.display = 'block';
+    }, 2500);
+};
+</script>
+</body>
+</html>
